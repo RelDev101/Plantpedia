@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="plant_green_deep">#24543A</color>
+    <color name="plant_green">#3F7553</color>
+    <color name="plant_green_light">#DDEBDD</color>
+    <color name="plant_cream">#F7F6EF</color>
+    <color name="plant_text_primary">#203229</color>
+    <color name="plant_text_secondary">#627166</color>
+    <color name="plant_card_surface">#FFFFFFFF</color>
+    <color name="plant_image_surface">#E8F0E5</color>
+    <color name="plant_image_border">#C8D8C8</color>
+</resources>

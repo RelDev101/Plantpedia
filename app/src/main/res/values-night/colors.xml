@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="plant_green_deep">#D8E9DB</color>
+    <color name="plant_green">#91C89B</color>
+    <color name="plant_green_light">#2A4432</color>
+    <color name="plant_cream">#131D17</color>
+    <color name="plant_text_primary">#E4EFE6</color>
+    <color name="plant_text_secondary">#B8C9BB</color>
+    <color name="plant_card_surface">#203027</color>
+    <color name="plant_image_surface">#1B2B20</color>
+    <color name="plant_image_border">#466A50</color>
+</resources>

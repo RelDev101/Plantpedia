@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Plantpedia</string>
+    <string name="home_intro">Kenali tanaman, manfaat, dan cara merawatnya.</string>
+    <string name="plants_section_title">Jelajahi tanaman</string>
+    <string name="about">Tentang aplikasi</string>
+    <string name="about_description">Ensiklopedia ringkas untuk mengenal karakteristik, manfaat, habitat, dan panduan perawatan tanaman.</string>
+    <string name="team_title">Anggota kelompok</string>
+    <string name="member_photo">Foto anggota kelompok</string>
+    <string name="member_name_placeholder">Nama anggota</string>
+    <string name="member_id_placeholder">NIM: 000000000</string>
+    <string name="plant_image_description">Ilustrasi tanaman</string>
+    <string name="share_plant">Bagikan informasi tanaman</string>
+    <string name="share_button">Bagikan</string>
+    <string name="share_subject">Tanaman %1$s — Plantpedia</string>
+    <string name="share_template">%1$s • %2$s
+
+%3$s
+
+Manfaat: %4$s
+
+Perawatan: %5$s
+
+Dari Plantpedia</string>
+    <string name="plant_not_found">Data tanaman tidak ditemukan.</string>
+    <string name="plant_details">Detail tanaman</string>
+    <string name="description_heading">Tentang tanaman</string>
+    <string name="characteristics_heading">Karakteristik</string>
+    <string name="benefits_heading">Manfaat</string>
+    <string name="habitat_heading">Habitat atau asal</string>
+    <string name="care_heading">Panduan perawatan</string>
+    <string name="back">Kembali</string>
+    <string name="splash_tagline">Kenali hijau di sekitarmu</string>
+</resources>

@@ -1,0 +1,16 @@
+<resources>
+    <style name="Base.Theme.Plantpedia" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/plant_green_deep</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/plant_green</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/plant_card_surface</item>
+        <item name="colorOnSurface">@color/plant_text_primary</item>
+        <item name="android:colorBackground">@color/plant_cream</item>
+        <item name="android:statusBarColor">@color/plant_cream</item>
+        <item name="android:navigationBarColor">@color/plant_cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.Plantpedia" parent="Base.Theme.Plantpedia" />
+</resources>

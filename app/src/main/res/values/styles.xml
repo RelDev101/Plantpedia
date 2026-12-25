@@ -1,0 +1,8 @@
+<resources>
+    <style name="PlantpediaBody">
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:textColor">@color/plant_text_secondary</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+    </style>
+</resources>
