@@ -13,10 +13,9 @@ import com.plantpedia.app.ui.applySystemBarInsets
 class AboutActivity : AppCompatActivity() {
     private data class Member(val name: String, val nim: String, val imageRes: Int)
 
-    // Ganti nama/NIM dan drawable placeholder setelah data anggota tersedia.
     private val members = listOf(
-        Member("Farrel Alfarrasi Haer", "NIM: 241351145", R.drawable.member_placeholder),
-        Member("Moch Nabil Gunawan", "NIM: 241351134", R.drawable.member_placeholder)
+        Member("Farrel Alfarrasi Haer", "NIM: 241351145", R.drawable.member_1),
+        Member("Moch Nabil Gunawan", "NIM: 241351134", R.drawable.member_2)
     )
 
     override fun onCreate(savedInstanceState: Bundle?) {
